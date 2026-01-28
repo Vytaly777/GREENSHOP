@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <link rel = "stylesheet" href="../style/reset.css">
+    <link rel="stylesheet" href="../style/form.css">
+    <title>Registration</title>
+</head>
+<body>
+<section>
+    <div class="container">
+        <h1>
+            <span class="log">Login</span>
+            <span class="pipe"></span>
+            <span class="register">Register</span>
+        </h1>
+        <p class="info">Enter your email and password to register.</p>
+        <form>
+
+            <input type="text" required pattern="[A-Za-z0-9]{3,16}" name="username" placeholder="Username">
+            <input type="email" required name="email" placeholder="Enter your email address">
+            <input type="password" name="password" required minlength="8" placeholder="Password">
+            <input type="password" name="password" placeholder="Confirm Password">
+            <div class="checkbox">
+                <input class="inp-cbx" id="terms" type="checkbox">
+                <label class="cbx" for="terms">
+            <span>
+            <svg width="12" height="10" viewBox="0 0 12 10">
+                <polyline points="1.5 6 4.5 9 10.5 1"></polyline>
+            </svg>
+            </span>
+                    <span>I accept privacy policy</span>
+                </label>
+            </div>
+
+            <button type="submit" name="submit" class="register-btn">Register</button>
+
+        </form>
+        <p class="line">
+            <span>Or register with</span>
+        </p>
+        <button class="button">
+            <span class="btn-google">
+                <svg width="20" height="20">
+                    <use xlink:href="../sprite.svg#google-registration"></use>
+                </svg>
+                <span>Continue with Google</span>
+            </span>
+        </button>
+        <button class="button">
+            <span class="btn-facebook">
+                <svg width="20" height="20">
+                    <use xlink:href="../sprite.svg#facebook-registration"></use>
+                </svg>
+                <span>Continue with Facebook</span>
+            </span>
+        </button>
+        <div class="green-line"></div>
+    </div>
+</section>
+
+</body>
+</html>
